@@ -1,4 +1,16 @@
-# 轻盈代理 0.2
+# 轻盈代理（LightProxy）
+
+[直接下载最新版 v0.6.5（Apple Silicon Mac）](https://github.com/aicuc/LightProxy/releases/download/v0.6.5/LightProxy-macOS-arm64-v0.6.5.zip)
+
+## 安装
+
+1. 下载并解压 ZIP，将 `LightProxy.app` 拖到「应用程序」文件夹，然后打开。若 macOS 阻止打开，在「系统设置 → 隐私与安全性」中找到该应用的提示，再选择「仍要打开」。
+2. 在菜单栏打开轻盈代理，选择「订阅配置 → 订阅地址…」，输入 Clash / Mihomo 订阅链接。保存后可开启「系统代理」。
+3. 如果要使用 TUN，在菜单中选择「虚拟网卡 TUN → 开启」。安装窗口出现时，在终端输入 Mac 管理员密码。安装完成后会自动启动应用并开启 TUN。
+
+已有后台服务的用户升级时，在 Finder 中右键点击解压后的 `LightProxy.app`，选择「显示包内容」，再打开 `Contents/Resources/Installer/Install.command`。安装器会更新应用和后台服务，并重新启动代理。
+
+## 简介
 
 原生 macOS 菜单栏代理工具。使用应用附带的 Mihomo v1.19.33 核心；运行时不连接 Sparkle，也不需要保留 Sparkle 应用。
 
